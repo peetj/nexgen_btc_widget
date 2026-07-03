@@ -1,0 +1,1 @@
+{'public': 'explicit BtcPriceFetcher(QObject *parent = nullptr);\n    ~BtcPriceFetcher();\n    \n    void fetchPrice(const QString& currency = "USD\');\n    \nsignals:\n    void priceReceived(double price', 'BtcPriceFetcher': 'error(const QString& error);'}
